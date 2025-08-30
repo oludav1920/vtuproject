@@ -1,0 +1,10 @@
+{
+    "require": {
+        "zircote/swagger-php": "*"
+    },
+    "autoload":{
+        "psr-4":{
+            "Vtu\\":"./"
+        }
+    }
+}
